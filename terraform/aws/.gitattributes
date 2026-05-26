@@ -1,4 +1,0 @@
-# Ensure shell scripts always have Unix line endings (LF, not CRLF)
-# This prevents issues when building Docker images on Windows
-*.sh text eol=lf
-entrypoint.sh text eol=lf

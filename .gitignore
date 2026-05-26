@@ -1,4 +1,6 @@
 *.DS_Store
+.env
+venv/
 storyboard.md
 TODO.txt
 data/connections/*

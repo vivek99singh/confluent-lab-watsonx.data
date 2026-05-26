@@ -1,0 +1,21 @@
+# ===============================
+# terraform.tfvars (copy this to terraform.tfvars and fill in)
+# ===============================
+
+prefix     = "vivek"
+aws_region = "us-east-1"
+
+# AWS credentials
+aws_access_key_id     = ""
+aws_secret_access_key = ""
+
+# Confluent Cloud (create Cloud API key at https://confluent.cloud/settings/api-keys)
+confluent_cloud_api_key    = ""
+confluent_cloud_api_secret = ""
+confluent_cloud_email      = ""
+cc_environment_id          = ""  # Leave empty to create new environment
+
+# Neon PostgreSQL (direct host, not pooler)
+neon_postgres_host     = "ep-xxxxx.us-east-1.aws.neon.tech"
+neon_postgres_user     = "debezium"
+neon_postgres_password = ""

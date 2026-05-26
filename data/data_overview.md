@@ -309,7 +309,7 @@ The three-stage approach ensures proper data dependencies:
 Prefer the repo helper, which builds `workshop-datagen:latest` from `data-generator/` if needed, mounts `data/`, exposes the health port, and optionally loads `data/.datagen.env`:
 
 ```sh
-# From workshop-tableflow-databricks/ (repository root for the labs)
+# From repository root
 ./data-generator/run.sh
 ```
 
